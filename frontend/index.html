@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wi-Fi Security Scanner &amp; Network Analyzer</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header>
+  <h1><i data-lucide="radar"></i>Wi-Fi Security Scanner &amp; Network Analyzer</h1>
+  <span id="priv" class="pill">Checking privileges</span><span id="stamp" class="muted num">No scan yet</span>
+  <button id="theme" aria-label="Toggle light or dark theme"><i data-lucide="sun-moon"></i></button>
+  <details id="exp"><summary class="btn"><i data-lucide="download"></i>Export Report</summary>
+    <div class="menu"><a data-export="csv">CSV</a><a data-export="txt">TXT</a><a data-export="html">Print Report</a></div></details>
+  <button id="run" class="primary"><i data-lucide="refresh-cw"></i><span>Run Scan</span></button>
+</header>
+<main>
+  <section id="kpis"></section>
+  <nav id="tabs"></nav>
+  <div id="banner"></div>
+  <section id="view"></section>
+</main>
+<aside id="drawer" hidden></aside>
+<script src="/static/app.js"></script>
+</body>
+</html>
